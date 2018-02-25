@@ -1,4 +1,5 @@
 ### Blufor
+* Wants to film the pilot alive (or dead, if shit happens) for X minutes to win (Parameter)
 * Has Air superiority with helicopters
 * Fields M113 for amphibian capability
 
@@ -10,8 +11,10 @@ Tracks the pilot by
 ***
 
 ### Opfor
+* Wants to film the pilot dead or alive for X minutes to win (Parameter)
 * Has boats for fast movement north and south
 * Fields BRDM for amphibian capability
+* Fields AI manned AA-Turrets in the no fly zone
 
 Tracks the pilot by 
 * Watching out for yellow signal flares
