@@ -6,22 +6,21 @@
 Tracks the pilot by 
 * Watching out for yellow signal flares
 * Watching out for blood trail
-* Enemy movement
+* Interpreting Enemy movement
 
 ***
 
 ### Opfor
 * Wants to film the pilot dead or alive for X minutes to win (Parameter)
 * Has boats for fast movement north and south
-* Fields BRDM for amphibian capability
 * Fields AI manned AA-Turrets in the no fly zone
 
 Tracks the pilot by 
 * Watching out for yellow signal flares
 * Watching out for blood trail
-* Scouts can interpret blood trail
-* Scouts field GPS tracker with 500m range
-* Enemy movement
+* Interpreting blood trail (Scouts only)
+* Scouts field GPS tracker with 1000m range (10000m if pilot is in vehicle)
+* Interpreting Enemy movement
 
 ***
 
@@ -32,4 +31,4 @@ Tracks the pilot by
 * Needs to heal in a medical vehicle of one side
 * Wants to be filmed by blufor to win
 * Can cooperate with opfor to buy lifetime
-* Can spectate when dead
+* Can respawn as blufor when dead
