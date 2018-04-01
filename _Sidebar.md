@@ -1,4 +1,6 @@
 # Overview
+[[Home]]
+
 [[Gameplay]]
 
 [[Crashed Pilot]]
