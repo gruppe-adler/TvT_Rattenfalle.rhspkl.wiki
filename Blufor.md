@@ -6,7 +6,8 @@ Blufor starts in their base. Crashed pilot site is marked on the map. Every Opfo
 * 2 HMMWV unarmed
 * 1 M1220 Medical
 * 1 M1220 M2
-__All vehicles respawn when they are destroyed.__
+
+_All vehicles respawn when they are destroyed._
 
 ### Equipment
 * Black Uniform, black helmet
