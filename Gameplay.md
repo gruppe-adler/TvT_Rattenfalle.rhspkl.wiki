@@ -20,7 +20,7 @@ Tracks the pilot by
 * Watching out for yellow signal flares
 * Watching out for blood trail
 * Interpreting blood trail (Scouts only)
-* Scouts field GPS tracker with 1000m range (10000m if pilot is in vehicle)
+* Scouts field GPS tracker with 2000m range (10000m if pilot is in vehicle)
 * Interpreting Enemy movement
 
 ***
