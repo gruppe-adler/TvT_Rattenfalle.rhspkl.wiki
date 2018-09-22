@@ -29,7 +29,7 @@ Tracks the pilot by
 * Has neither GPS nor Map
 * Has no weapon
 * Bleeds out after X Minutes (Parameter)
-* Needs to heal in a medical vehicle of one side
+* Needs to be stabilized by a medic of one side to get into a vehicle
 * Wants to be filmed by blufor to win
 * Can cooperate with opfor to buy lifetime
 * Can respawn as blufor when dead
